@@ -673,12 +673,12 @@ print(classes[ans[0]])</code></pre>`,
 
   {
   id: "what-it-actually-takes-to-own-a-cafe",
-  title: "I Love Cafés--So I Researched The Economics of Owning One",
+  title: "I Love Cafés--So I Researched the Economics of Owning One",
   month: "Aug 2026",
   day: "17",
   tags: ["Non-technical", "Business"],
   excerpt:
-    "I love café hopping, trying different types of coffee, and finding cafés where I can sit down with my laptop and completely lock in. That passion recently made me wonder what it would actually take to own one, and the business behind a cozy café is much more complicated than it looks.",
+    "Café hopping is one of my favorite activities, and I had imagined everything about my own café someday except the business behind it. So I worked through the numbers: what it costs to open one, why a $5 latte doesn't make anyone rich, and how many customers a day it takes to break even.",
   body: [
     `<p>
       I love café hopping.
@@ -689,7 +689,7 @@ print(classes[ans[0]])</code></pre>`,
     </p>
 
     <p>
-      There is something about cafés that has always appealed to me. The sound of baristas tinkering with coffee machines, the smell of fresh coffee, the background activities, , people working on laptops, friends catching up, someone reading alone in the corner--it all creates an atmosphere that I genuinely enjoy.
+      There is something about cafés that has always appealed to me. The sound of baristas tinkering with coffee machines, the smell of fresh coffee, the background activities, people working on laptops, friends catching up, someone reading alone in the corner--it all creates an atmosphere that I genuinely enjoy.
     </p>
 
     <p>
@@ -720,770 +720,465 @@ print(classes[ans[0]])</code></pre>`,
       <strong>the numbers.</strong>
     </p>`,
 
-    `<h2 style="color: #08306B;">How Much Does It Actually Cost to Open a Café?</h2>
+    `<figure><img src="images/cafe-laptop.jpg" alt="My laptop and two iced drinks on a café table, with the coffee counter in the background" loading="lazy" /></figure>
+
+    <h2 style="color: #08306B;">The Financial Reality of Opening a Café</h2>
 
     <p>
-      One of the first things that surprised me was just how expensive opening a café can be.
+      Opening a café requires considerably more capital than I had initially imagined. Depending on the location, size, existing infrastructure, and business model, an independent sit-down café could require anywhere from <strong>$80,000 to $300,000 or more</strong> in initial investment.
     </p>
 
     <p>
-      For a standard independent café in the United States, the initial investment can fall somewhere around <strong>$80,000 to $300,000</strong>, depending heavily on the type of space you take over.
+      The coffee machines, beautiful furniture, and aesthetic interiors that customers notice represent only a portion of that investment.
     </p>
 
     <p>
-      That huge range actually makes sense once you understand the biggest decision involved.
+      Much of the money goes toward things customers rarely think about: plumbing, electrical systems, ventilation, water filtration, refrigeration, commercial kitchen infrastructure, permits, and health and safety compliance.
     </p>
 
     <p>
-      Are you taking over a location that was already a café?
+      An illustrative startup budget for a small independent café might look something like this:
+    </p>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr><th>Expense</th><th>Estimated Cost</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Renovation and construction</td><td>$45,000</td></tr>
+          <tr><td>Commercial coffee equipment</td><td>$25,000</td></tr>
+          <tr><td>Furniture and interior design</td><td>$15,000</td></tr>
+          <tr><td>Refrigeration and kitchen equipment</td><td>$15,000</td></tr>
+          <tr><td>Permits, licenses, and professional fees</td><td>$5,000</td></tr>
+          <tr><td>Initial inventory</td><td>$5,000</td></tr>
+          <tr><td>Lease deposit and initial rent</td><td>$10,000</td></tr>
+          <tr><td>Branding, marketing, and POS systems</td><td>$5,000</td></tr>
+          <tr><td>Working capital reserve</td><td>$60,000</td></tr>
+          <tr class="total"><td>Total estimated investment</td><td>$185,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      These are hypothetical planning figures rather than industry averages. A small takeaway coffee shop might require substantially less, while a larger specialty café in an expensive city could easily exceed this budget.
     </p>
 
     <p>
-      Or are you turning an ordinary retail space into one?
+      What surprised me most was how much money goes into making a space functional before making it beautiful.
     </p>
 
     <p>
-      If you inherit a former café, the space may already have commercial plumbing, ventilation, electrical work, a grease trap, counters, and perhaps even some equipment.
-    </p>
-
-    <p>
-      That can save an enormous amount of money.
-    </p>
-
-    <p>
-      But if you lease an empty retail shell, suddenly you are responsible for building almost everything from scratch.
-    </p>
-
-    <p>
-      Commercial construction can cost roughly <strong>$80 to $150 per square foot</strong>. For a 1,200-square-foot café, that alone could mean around <strong>$96,000 to $180,000</strong> before buying coffee beans, furniture, or even the espresso machine.
-    </p>
-
-    <p>
-      That completely changed how I looked at café spaces. Everytime I walking into a new café, how much it cost to build.
-    </p>
-
-    <p>
-      When I walk into a beautiful café now, I don't just see the design.
+      Every time I walk into a new café now, I find myself wondering how much it cost to build.
     </p>`,
 
-    `<h2 style="color: #08306B;">Then Comes the Espresso Machine</h2>
+    `<h2 style="color: #08306B;">Opening a Café Is One Thing. Keeping It Open Is Another.</h2>
 
     <p>
-      Of course, if you are opening a specialty café, you need serious coffee equipment.
+      Suppose I somehow manage to accumulate enough money to open my dream café. That still leaves me with another problem: keeping it alive until it becomes financially sustainable.
     </p>
 
     <p>
-      And serious coffee equipment is expensive.
+      A newly opened café cannot necessarily expect a consistent stream of customers from its first day. It takes time to build a reputation, establish a loyal customer base, understand local demand, and figure out which menu items actually sell.
     </p>
 
     <p>
-      A commercial espresso machine can range from roughly <strong>$5,000 for an entry-level machine to more than $20,000 for premium equipment</strong>.
+      Meanwhile, the expenses continue regardless of how many people walk through the door.
     </p>
 
     <p>
-      And you cannot stop there.
+      Rent is due. Employees need to be paid. Ingredients need to be purchased. Equipment needs maintenance. Electricity bills do not disappear simply because business was slow that month.
     </p>
 
     <p>
-      A functioning café may also need:
+      This is where working capital becomes particularly important. It is the money available to fund everyday operations while the business establishes itself or experiences periods of financial difficulty.
+    </p>
+
+    <p>
+      For example, if a café has a monthly cash shortfall of $10,000 during its early months, a $60,000 reserve would cover approximately six months of that shortfall, assuming it remains unchanged.
+    </p>
+
+    <p>
+      A business can have promising long-term prospects and still fail because it runs out of cash in the short term.
+    </p>`,
+
+    `<h2 style="color: #08306B;">The $5 Latte Paradox</h2>
+
+    <p>
+      One of the first things that puzzled me was why cafés struggle financially when coffee appears to have such an attractive profit margin.
+    </p>
+
+    <p>
+      Consider a hypothetical $5 latte.
+    </p>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr><th>Component</th><th>Cost</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Coffee beans</td><td>$0.50</td></tr>
+          <tr><td>Milk</td><td>$0.45</td></tr>
+          <tr><td>Cup and lid</td><td>$0.25</td></tr>
+          <tr><td>Other consumables</td><td>$0.10</td></tr>
+          <tr class="total"><td>Total direct material cost</td><td>$1.30</td></tr>
+          <tr><td>Selling price</td><td>$5.00</td></tr>
+          <tr><td>Amount remaining</td><td>$3.70</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      After accounting for ingredients and packaging, approximately <strong>74%</strong> of the selling price remains.
+    </p>
+
+    <p>
+      At first glance, that seems like an exceptionally profitable product. However, the remaining $3.70 is not what the café owner takes home. It still needs to contribute toward employee wages, rent, utilities, payment processing fees, insurance, equipment maintenance, marketing, and other operating expenses.
+    </p>
+
+    <p>
+      The distinction between product-level margins and overall business profitability is fundamental here.
+    </p>
+
+    <p>
+      A café can sell products with high margins while operating on remarkably thin profits as a business. A $5 latte might be inexpensive to produce in terms of ingredients, but the infrastructure required to consistently make and serve that latte is anything but inexpensive.
+    </p>
+
+    <p>
+      Customers are essentially paying for both the beverage and the entire system that makes it available to them.
+    </p>`,
+
+    `<h2 style="color: #08306B;">What Would My Hypothetical Café Actually Earn?</h2>
+
+    <p>
+      I wanted to understand what these numbers would look like in practice, so I constructed a simplified financial model for a small independent café.
+    </p>
+
+    <p>
+      Let's assume the following:
     </p>
 
     <ul>
-      <li>multiple coffee grinders,</li>
-      <li>refrigeration,</li>
-      <li>batch brewers,</li>
-      <li>blenders,</li>
-      <li>water filtration,</li>
-      <li>a point-of-sale system,</li>
-      <li>smallwares,</li>
-      <li>cups and serving equipment,</li>
-      <li>tables and chairs,</li>
-      <li>storage,</li>
-      <li>and all the other equipment customers rarely notice.</li>
+      <li>An average of 130 customer transactions per day.</li>
+      <li>An average transaction value of $7.</li>
+      <li>Operations for 30 days per month.</li>
     </ul>
 
     <p>
-      Altogether, an equipment budget for a standard specialty café can easily reach <strong>$30,000 to $60,000</strong>.
+      This would generate $910 in daily revenue, $27,300 in monthly revenue, and approximately <strong>$327,600 in annual revenue</strong>, assuming consistent sales throughout the year.
     </p>
 
     <p>
-      Suddenly that beautiful La Marzocco sitting on the counter looks a little different when you realize it may cost as much as a car.
+      Over $300,000 in annual revenue sounds impressive until we account for the expenses.
+    </p>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr><th>Monthly Financial Breakdown</th><th>Amount</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Revenue</td><td>$27,300</td></tr>
+          <tr><td>Ingredients and packaging (28%)</td><td>−$7,644</td></tr>
+          <tr><td>Labor (32%)</td><td>−$8,736</td></tr>
+          <tr><td>Rent</td><td>−$3,000</td></tr>
+          <tr><td>Utilities, insurance, maintenance, and other expenses</td><td>−$5,000</td></tr>
+          <tr class="total"><td>Estimated monthly operating profit</td><td>$2,920</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      That leaves an operating margin of approximately <strong>10.7%</strong>, or <strong>$35,040</strong> in annual operating profit before interest, taxes, depreciation, and any owner compensation not already included in labor expenses.
+    </p>
+
+    <p>
+      The owner compensation part is especially important. If I were working full-time at the café without paying myself a salary, that $35,040 would also have to compensate me for my own labor.
+    </p>
+
+    <p>
+      In that scenario, I would have invested a substantial amount of capital, taken on significant financial risk, and potentially committed to working long hours for a relatively modest financial return.
+    </p>
+
+    <p>
+      And this model assumes relatively consistent business throughout the year, which is unlikely in reality.
+    </p>
+
+    <p>
+      If daily transactions dropped from 130 to 100, monthly revenue would fall to $21,000. Assuming the same fixed expenses and proportional ingredient and labor costs, monthly operating profit would shrink to just <strong>$400</strong>.
+    </p>
+
+    <p>
+      In reality, staffing expenses cannot always be reduced proportionally when customer traffic falls, so the outcome could be worse.
+    </p>
+
+    <p>
+      A seemingly small change in customer traffic can make an enormous difference to the financial health of a café.
     </p>`,
 
-    `<h2 style="color: #08306B;">Before You Sell Anything, You Have to Pay for the Space</h2>
+    `<h2 style="color: #08306B;">The Economics of a Beautiful Location</h2>
+
+    <figure><img src="images/cafe-gold-table.jpg" alt="A sunlit café corner with a marble-and-brass bistro table, an upholstered chair, and a view of the plaza outside" loading="lazy" /></figure>
 
     <p>
-      Then there is rent.
+      Whenever I discover a beautiful café in a particularly vibrant neighborhood, I instinctively think about how fortunate the owner must be to have secured that location.
     </p>
 
     <p>
-      And rent might be the single number that matters most in the entire café business.
+      From a business perspective, however, a desirable location is not necessarily a financially sustainable one.
     </p>
 
     <p>
-      A landlord may require the first month's rent, last month's rent, and one to three months of security deposit before the business even opens.
+      A location with high foot traffic, large windows, excellent visibility, and proximity to offices or universities can also come with significantly higher commercial rent.
     </p>
 
     <p>
-      Depending on the city and location, that can mean putting down <strong>tens of thousands of dollars just to receive the keys</strong>.
+      Suppose a café pays $5,000 per month in rent and generates $30,000 in monthly revenue. Rent alone would consume approximately <strong>16.7%</strong> of its sales.
     </p>
 
     <p>
-      And then you still have construction, equipment, permits, inventory, inspections, insurance, and hiring ahead of you.
+      If monthly revenue falls to $20,000 during a particularly slow period, rent would suddenly consume <strong>25%</strong> of revenue, even though the lease itself has not changed.
     </p>
 
     <p>
-      Once everything is included, a realistic startup budget for a medium-sized independent café can reach approximately <strong>$150,000 to $250,000</strong>.
+      The challenge is not simply finding the most attractive location. It is finding a location where the additional revenue generated by its desirability can justify the additional cost.
     </p>
 
     <p>
-      But even that is not necessarily enough.
+      The same principle applies to interior design. Comfortable furniture, beautiful lighting, and generous seating can strengthen a café's identity and attract loyal customers. But they also require capital, occupy valuable commercial space, and may encourage customers to stay longer.
     </p>
 
     <p>
-      A café also needs working capital.
+      Which brings me to perhaps the most interesting contradiction I discovered.
     </p>`,
 
-    `<h2 style="color: #08306B;">The Money You Need After Opening Might Matter More Than the Money You Need to Open</h2>
+    `<h2 style="color: #08306B;">Am I Actually the Kind of Customer a Café Wants?</h2>
 
     <p>
-      This was probably the thing that changed my understanding the most.
+      I am exactly the kind of person who enjoys ordering a coffee, opening my laptop, and spending several hours working in a café.
     </p>
 
     <p>
-      It is easy to think:
-    </p>
-
-    <blockquote>
-      <p>
-        If I have enough money to build the café, buy the equipment, and open the doors, I'm ready.
-      </p>
-    </blockquote>
-
-    <p>
-      Not necessarily.
+      Until recently, I had never considered what that might mean economically for the business.
     </p>
 
     <p>
-      Opening is only the beginning.
+      Imagine two customers visiting a café.
+    </p>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr><th></th><th>Customer A</th><th>Customer B</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Amount spent</td><td>$7</td><td>$5</td></tr>
+          <tr><td>Time spent in the café</td><td>3 hours</td><td>15 minutes</td></tr>
+          <tr><td>Revenue per occupied seat-hour</td><td>$2.33</td><td>$20.00</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Customer A spends more money, but Customer B generates considerably more revenue relative to the amount of time they occupy a seat.
     </p>
 
     <p>
-      Once the café starts operating, rent still arrives every month.
+      During peak hours, when every table is occupied and potential customers are unable to find seating, long-staying customers can create an opportunity cost for the business.
     </p>
 
     <p>
-      Employees need to be paid.
+      But the situation becomes more complicated during quieter hours.
     </p>
 
     <p>
-      Suppliers need payment.
+      If a café is nearly empty at 3 p.m., someone spending three hours working there may not be displacing any other paying customers. Their presence contributes revenue, creates atmosphere, and may even make the café appear more welcoming to people passing by.
     </p>
 
     <p>
-      Utilities keep running.
+      Long-staying customers can also become regulars, recommend the café to friends, purchase additional items, and develop an emotional attachment to the space.
     </p>
 
     <p>
-      Equipment needs maintenance.
+      Their value cannot necessarily be measured through a single transaction. Customer lifetime value matters too.
     </p>
 
     <p>
-      But your customer base may still be developing.
+      I find this particularly fascinating because it illustrates how the same customer behavior can be economically beneficial or disadvantageous depending on the circumstances.
     </p>
 
     <p>
-      Most new cafés do not immediately become consistently profitable. It can take around <strong>six to eighteen months</strong> to establish predictable traffic and reach stable profitability.
+      It also explains why some cafés embrace remote workers with Wi-Fi, power outlets, and comfortable seating, while others discourage laptop use during busy periods.
     </p>
 
     <p>
-      That means a new owner may need another <strong>$60,000 to $100,000 in working capital</strong> available to survive the early months.
-    </p>
-
-    <p>
-      This is where the café business started becoming much clearer to me.
-    </p>
-
-    <p>
-      A busy-looking café is not automatically a profitable café.
-    </p>
-
-    <p>
-      And a café can actually have customers every day while still being financially unhealthy.
+      Both approaches can make sense. They simply reflect different business models.
     </p>`,
 
-    `<h2 style="color: #08306B;">But Coffee Has an Incredible Product Margin</h2>
+    `<h2 style="color: #08306B;">Cafés Have an Afternoon Problem</h2>
+
+    <figure><img src="images/cafe-plants.jpg" alt="A plant-filled café with a brick wall, wooden tables, and sunlight coming through the front windows" loading="lazy" /></figure>
 
     <p>
-      At this point, owning a café might sound like a terrible idea.
+      One aspect of café economics that I had not previously considered is how unevenly revenue can be distributed throughout the day.
     </p>
 
     <p>
-      But then comes the reason the business can work.
+      For cafés serving morning commuters, a substantial portion of daily sales may occur between opening and noon. Once the morning coffee rush ends, customer traffic can decline considerably.
     </p>
 
     <p>
-      Coffee itself has an incredible gross margin.
+      Yet the café may remain open for another six or eight hours, continuing to pay employees, consume electricity, and occupy expensive commercial space.
     </p>
 
     <p>
-      Imagine selling a specialty latte for around <strong>$5</strong>.
+      The challenge is finding ways to make those quieter hours financially productive.
     </p>
 
     <p>
-      The coffee, milk, syrup, cup, and lid might cost somewhere around <strong>$0.70 to $0.90</strong>.
+      This helps explain why many cafés expand beyond traditional coffee offerings. Lunch menus, matcha, specialty teas, pastries, desserts, seasonal drinks, and evening events can attract customers who would otherwise have little reason to visit after the morning rush.
     </p>
 
     <p>
-      That means the drink itself can carry a gross margin of roughly <strong>80--85%</strong>.
+      Some cafés sell coffee beans, merchandise, or brewing equipment. Others organize book clubs, workshops, community gatherings, or private events.
     </p>
 
     <p>
-      Drip coffee can be even more impressive.
+      These are not necessarily just creative additions to the business. They can diversify revenue and make better use of existing infrastructure.
     </p>
 
     <p>
-      A coffee sold for around $3.50 might contain only $0.30--$0.40 worth of raw ingredients.
+      Of course, expanding the menu introduces its own complications. More ingredients can mean additional inventory, food waste, equipment requirements, employee training, and operational complexity.
     </p>
 
     <p>
-      From a product perspective, that is an amazing business.
+      Selling more things does not automatically make a business more profitable.
     </p>
 
     <p>
-      You buy ingredients for less than a dollar, transform them into a drink, and sell it for several times the ingredient cost.
+      A café owner must determine whether the additional revenue justifies the additional expenses and complexity. Sometimes, a smaller, carefully designed menu may be more financially effective than an extensive one.
     </p>
 
     <p>
-      And you can repeat that transaction hundreds of times per day.
-    </p>
-
-    <p>
-      But this is also where café economics becomes deceptive.
-    </p>
-
-    <p>
-      Because an 85% margin on your latte does <strong>not</strong> mean the owner keeps 85%.
-    </p>
-
-    <p>
-      Not even close.
+      The quiet afternoon that I find so peaceful as a customer might be one of the more difficult periods for a café owner to manage.
     </p>`,
 
-    `<h2 style="color: #08306B;">An 85% Drink Margin Can Become a 5% Business Margin</h2>
+    `<h2 style="color: #08306B;">How Many Customers Would My Café Need to Survive?</h2>
 
     <p>
-      This was perhaps the biggest misconception I had about coffee shops.
+      Returning to my hypothetical café, I wanted to calculate its break-even point: the minimum level of sales required to cover its operating expenses.
     </p>
 
     <p>
-      The drink margin is only the starting point.
-    </p>
-
-    <p>
-      From there, the rest of the business starts taking its share.
-    </p>
-
-    <p>
-      Employees.
-    </p>
-
-    <p>
-      Rent.
-    </p>
-
-    <p>
-      Milk.
-    </p>
-
-    <p>
-      Coffee beans.
-    </p>
-
-    <p>
-      Food.
-    </p>
-
-    <p>
-      Utilities.
-    </p>
-
-    <p>
-      Insurance.
-    </p>
-
-    <p>
-      Software.
-    </p>
-
-    <p>
-      Maintenance.
-    </p>
-
-    <p>
-      Card-processing fees.
-    </p>
-
-    <p>
-      Packaging.
-    </p>
-
-    <p>
-      Marketing.
-    </p>
-
-    <p>
-      Waste.
-    </p>
-
-    <p>
-      Repairs.
-    </p>
-
-    <p>
-      Taxes.
-    </p>
-
-    <p>
-      Once all of those expenses are accounted for, the actual net profit can fall dramatically.
-    </p>
-
-    <p>
-      A mature, well-run independent specialty café may achieve something around a <strong>10--15% net profit margin</strong>.
-    </p>
-
-    <p>
-      Across the broader industry, particularly once weaker-performing locations are included, margins can be closer to <strong>5--7%</strong>.
-    </p>
-
-    <p>
-      So a café that generates $500,000 per year is not necessarily making the owner $500,000.
-    </p>
-
-    <p>
-      At a 10% margin, the actual net profit would be around $50,000.
-    </p>
-
-    <p>
-      That distinction matters enormously.
-    </p>`,
-
-    `<h2 style="color: #08306B;">Labor Is the Number Café Owners Have to Watch Constantly</h2>
-
-    <p>
-      The biggest operating expense for many cafés is labor.
-    </p>
-
-    <p>
-      A well-run independent café may spend roughly <strong>28--35% of total revenue on labor</strong>.
-    </p>
-
-    <p>
-      And there is a surprisingly small margin for error.
-    </p>
-
-    <p>
-      Push labor costs too high and profitability disappears.
-    </p>
-
-    <p>
-      Cut labor too aggressively and suddenly service becomes slow, drinks become inconsistent, tables stay dirty, employees burn out, and customers stop returning.
-    </p>
-
-    <p>
-      So café owners are constantly balancing two competing realities:
-    </p>
-
-    <p>
-      <strong>They need enough people to deliver a great experience.</strong>
-    </p>
-
-    <p>
-      But also:
-    </p>
-
-    <p>
-      <strong>They need payroll to remain low enough for the business to survive.</strong>
-    </p>
-
-    <p>
-      That sounds exhausting.
-    </p>
-
-    <p>
-      The coffee is only the visible part.
-    </p>`,
-
-    `<h2 style="color: #08306B;">Rent Can Quietly Kill an Otherwise Great Café</h2>
-
-    <p>
-      If I ever seriously considered opening a café, rent would probably be the number I would obsess over most.
-    </p>
-
-    <p>
-      The general target is roughly <strong>10--14% of total revenue</strong>.
-    </p>
-
-    <p>
-      Once rent climbs much higher, the economics become increasingly difficult.
-    </p>
-
-    <p>
-      And this creates a strange contradiction.
-    </p>
-
-    <p>
-      The café location everyone wants is often exactly the location that can destroy the business.
-    </p>
-
-    <p>
-      Beautiful corner unit.
-    </p>
-
-    <p>
-      Huge windows.
-    </p>
-
-    <p>
-      Great natural light.
-    </p>
-
-    <p>
-      Busy pedestrian street.
-    </p>
-
-    <p>
-      Perfect neighborhood.
-    </p>
-
-    <p>
-      Amazing visibility.
-    </p>
-
-    <p>
-      And an enormous rent bill.
-    </p>
-
-    <p>
-      A location can look ideal while being financially impossible.
-    </p>
-
-    <p>
-      If your realistic projected revenue suggests that rent will consume 18% or 20% of sales, no amount of beautiful latte art fixes the underlying problem.
-    </p>
-
-    <p>
-      And unlike changing your menu, upgrading your grinder, or redesigning the furniture, rent is difficult to change.
-    </p>
-
-    <p>
-      Commercial leases can lock a business into the same decision for years.
-    </p>
-
-    <p>
-      A bad lease is not simply an expensive month.
-    </p>
-
-    <p>
-      It can become an expensive five years.
-    </p>`,
-
-    `<h2 style="color: #08306B;">Cafés Have a Four-Hour Problem</h2>
-
-    <p>
-      There was another piece of café economics that immediately made sense once I thought about my own café habits.
-    </p>
-
-    <p>
-      Most cafés make a huge share of their money in the morning.
-    </p>
-
-    <p>
-      The busiest window is often somewhere between <strong>7:00 a.m. and noon</strong>.
-    </p>
-
-    <p>
-      In fact, the 10:00 a.m. to noon period alone can generate a remarkably large portion of daily sales.
-    </p>
-
-    <p>
-      People grab coffee before work.
-    </p>
-
-    <p>
-      Students stop in.
-    </p>
-
-    <p>
-      Commuters order breakfast.
-    </p>
-
-    <p>
-      Remote workers get their first drink.
-    </p>
-
-    <p>
-      People hold morning meetings.
-    </p>
-
-    <p>
-      And then lunch arrives.
-    </p>
-
-    <p>
-      Traffic slows.
-    </p>
-
-    <p>
-      By 2:00 or 3:00 in the afternoon, many cafés become noticeably quieter.
-    </p>
-
-    <p>
-      As someone who loves locking in at a café, I actually love this part.
-    </p>
-
-    <p>
-      The morning crowd disappears. The room gets calmer. I can sit with my laptop, order another coffee, and work for hours.
-    </p>
-
-    <p>
-      But from the owner's perspective, that peaceful afternoon is a problem.
-    </p>
-
-    <p>
-      The café is still paying rent.
-    </p>
-
-    <p>
-      Employees are still working.
-    </p>
-
-    <p>
-      Lights are still on.
-    </p>
-
-    <p>
-      Air conditioning is still running.
-    </p>
-
-    <p>
-      The espresso machine is still powered.
-    </p>
-
-    <p>
-      But fewer transactions are happening.
-    </p>
-
-    <p>
-      Which raises a question the owner has to answer:
-    </p>
-
-    <p>
-      <strong>How do you make money after the morning rush?</strong>
-    </p>`,
-
-    `<h2 style="color: #08306B;">The Best Cafés Give People Reasons to Stay--or Return--Later</h2>
-
-    <p>
-      This made me think differently about cafés that sell more than coffee.
-    </p>
-
-    <p>
-      A strong food program can generate lunch revenue.
-    </p>
-
-    <p>
-      Pastries increase average transaction value.
-    </p>
-
-    <p>
-      Retail bags of coffee create additional sales.
-    </p>
-
-    <p>
-      Merchandise helps.
-    </p>
-
-    <p>
-      Some cafés host community events.
-    </p>
-
-    <p>
-      Others transform into a different kind of social space in the evening.
-    </p>
-
-    <p>
-      The idea is simple:
-    </p>
-
-    <p>
-      If nearly all of your revenue depends on four busy morning hours, the business becomes vulnerable.
-    </p>
-
-    <p>
-      A café that can generate meaningful afternoon and evening revenue gets far more value from the same rent and the same physical space.
-    </p>
-
-    <p>
-      And suddenly all those cafés that sell sandwiches, books, plants, beans, tote bags, pastries, workshops, or evening experiences make much more sense to me.
-    </p>
-
-    <p>
-      They are not distracting from coffee.
-    </p>
-
-    <p>
-      They are solving the economics of the space.
-    </p>`,
-
-    `<h2 style="color: #08306B;">Why Do So Many Cafés Fail?</h2>
-
-    <p>
-      The numbers here are difficult.
-    </p>
-
-    <p>
-      A large share of independent coffee shops close within their first five years.
-    </p>
-
-    <p>
-      But interestingly, the main reason is usually not bad coffee.
-    </p>
-
-    <p>
-      A café can serve genuinely excellent coffee and still fail.
-    </p>
-
-    <p>
-      The bigger problems tend to be things like:
+      Using the earlier assumptions:
     </p>
 
     <ul>
-      <li>rent that was too high from the beginning,</li>
-      <li>insufficient working capital,</li>
-      <li>unexpected construction expenses,</li>
-      <li>labor costs that became unsustainable,</li>
-      <li>weak afternoon sales,</li>
-      <li>poor operational systems,</li>
-      <li>lack of differentiation,</li>
-      <li>or simply underestimating how complicated running the business would be.</li>
+      <li>Monthly fixed expenses: $8,000.</li>
+      <li>Variable expenses: 60% of revenue.</li>
+      <li>Average transaction value: $7.</li>
+      <li>Operating days: 30 per month.</li>
     </ul>
 
     <p>
-      Every small operational problem eventually becomes financial.
+      Every $7 transaction contributes approximately $2.80 toward covering fixed expenses under this simplified model.
+    </p>
+
+    <p>
+      The café would therefore need approximately <strong>$20,000 in monthly revenue, or 96 transactions per day</strong>, to break even.
+    </p>
+
+    <p>
+      Here is how different levels of customer traffic would affect the business:
+    </p>
+
+    <div class="post-table-wrap">
+      <table class="post-table">
+        <thead>
+          <tr><th>Daily Transactions</th><th>Monthly Revenue</th><th>Monthly Operating Profit</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>70</td><td>$14,700</td><td>−$2,120</td></tr>
+          <tr><td>90</td><td>$18,900</td><td>−$440</td></tr>
+          <tr><td>100</td><td>$21,000</td><td>$400</td></tr>
+          <tr><td>130</td><td>$27,300</td><td>$2,920</td></tr>
+          <tr><td>160</td><td>$33,600</td><td>$5,440</td></tr>
+          <tr><td>200</td><td>$42,000</td><td>$8,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      This is, of course, a simplified model. Actual labor expenses are partly fixed, higher customer volumes may require additional employees, and seasonal fluctuations, equipment failures, debt repayments, and unexpected expenses can significantly change the outcome.
+    </p>
+
+    <p>
+      Nevertheless, the model illustrates how sensitive café profitability can be to customer traffic, pricing, and operating expenses.
+    </p>
+
+    <p>
+      It also makes me appreciate why café owners care about things that might seem insignificant from a customer's perspective: an additional pastry purchase, a returning customer, a slight reduction in food waste, or a particularly successful seasonal drink.
+    </p>
+
+    <p>
+      Over hundreds of transactions, these seemingly insignificant differences accumulate.
     </p>`,
 
-    `<h2 style="color: #08306B;">A Small Neighborhood Café: What Could the Numbers Look Like?</h2>
+    `<h2 style="color: #08306B;">A Café Is More Than a Coffee Business</h2>
 
     <p>
-      Imagine opening a relatively small neighborhood café.
+      The more I researched café economics, the more I realized that selling coffee is only one component of operating a successful café.
     </p>
 
     <p>
-      You invest around <strong>$150,000</strong> in construction and equipment and maintain another <strong>$60,000</strong> as working capital.
+      It is simultaneously a hospitality business, a retail business, a food service business, a brand, and a carefully managed physical space.
     </p>
 
     <p>
-      Rent is around $3,000 per month.
+      An owner must understand consumer behavior, inventory management, pricing, employee management, marketing, supply chains, and cash flow. They must also create an experience that distinguishes their café from the numerous alternatives available to customers.
     </p>
 
     <p>
-      Once established, perhaps the business eventually generates around <strong>$250,000 to $320,000 in annual revenue</strong>.
+      That distinction might come from exceptional coffee, distinctive interiors, convenience, community, or something as simple as remembering a regular customer's order.
     </p>
 
     <p>
-      At a 10% net margin, annual profit might be approximately:
+      Personally, some of my favorite cafés are not necessarily the ones that serve the best coffee. They are the ones where I enjoy being.
     </p>
 
     <p>
-      <strong>$25,000--$32,000.</strong>
+      There is value in having somewhere to go when I want a change of environment, somewhere to read, somewhere to work, somewhere to catch up with a friend, or simply somewhere to exist without needing a particular reason.
     </p>
 
     <p>
-      At an excellent 15% margin:
+      That experience is difficult to quantify, yet it can be precisely what brings customers back.
     </p>
 
     <p>
-      <strong>$37,500--$48,000.</strong>
-    </p>
-
-    <p>
-      And that may still need to support the owner financially.
-    </p>
-
-    <p>
-      This is where the idea of opening a tiny café and casually living off the profits starts to look considerably less romantic.
-    </p>
-
-    <p>
-      It can absolutely work.
-    </p>
-
-    <p>
-      But it is not necessarily passive wealth.
-    </p>
-
-    <p>
-      You may have invested more than $200,000 into a business that ultimately produces an income comparable to a regular salary while requiring enormous operational responsibility.
+      The business challenge is figuring out how to preserve that experience while generating enough revenue to sustain it.
     </p>`,
-
 
     `<h2 style="color: #08306B;">Would I Still Want to Own a Café?</h2>
 
     <p>
-      Strangely enough, learning all of this did not make me like cafés any less.
+      Yes, although I think about it very differently now.
     </p>
 
     <p>
-      If anything, it made me appreciate them more.
+      Before researching the business, most of my imaginary café revolved around its interior, the quality of its coffee, its atmosphere, and the experience I wanted people to have.
     </p>
 
     <p>
-      Now when I find a small independent café that has been around for years, I understand that I am looking at more than good coffee.
+      Now, I would also be thinking about the commercial lease, employee scheduling, customer retention, inventory turnover, cash reserves, average transaction value, and what happens to revenue on a rainy Tuesday afternoon.
     </p>
 
     <p>
-      I am looking at a business that somehow figured out hundreds of tiny things simultaneously.
+      None of this has made cafés less beautiful to me. If anything, it has made me appreciate independent cafés more.
     </p>
 
     <p>
-      The owner found a workable location.
-    </p>
-
-    <p>
-      Someone negotiated the lease.
-    </p>
-
-    <p>
-      Someone funded the construction.
-    </p>
-
-    <p>
-      Someone chose the equipment.
-    </p>
-
-    <p>
-      Someone built the menu.
-    </p>
-
-    <p>
-      Someone hired and trained the staff.
-    </p>
-
-    <p>
-      Someone survived the quiet months.
-    </p>
-
-    <p>
-      Someone made enough customers want to come back.
-    </p>
-
-    <p>
-      And somehow, after all of that, they created a space where I can walk in, order a coffee, open my laptop, put my headphones on, and lock in for the afternoon without thinking about any of it.
-    </p>
-
-    <p>
-      That is probably what I find most fascinating about cafés now.
+      Behind the seemingly effortless experience of sitting by a window with a cup of coffee is an enormous amount of planning, investment, labor, uncertainty, and everyday decision-making.
     </p>
 
     <p>
@@ -1491,63 +1186,7 @@ print(classes[ans[0]])</code></pre>`,
     </p>
 
     <p>
-      And the really great cafés somehow make sure you never notice the difference.
-    </p>
-
-    <p>
-      My curiosity started because I love café hopping and tasting different coffees.
-    </p>
-
-    <p>
-      I wanted to understand what it would take to create one of those spaces myself someday.
-    </p>
-
-    <p>
-      What I found was a business that is much harder, more capital-intensive, and more operationally demanding than its cozy image suggests.
-    </p>
-
-    <p>
-      But I also found something strangely appealing about it.
-    </p>
-
-    <p>
-      A good café is selling routine.
-    </p>
-
-    <p>
-      Comfort.
-    </p>
-
-    <p>
-      Convenience.
-    </p>
-
-    <p>
-      Taste.
-    </p>
-
-    <p>
-      Community.
-    </p>
-
-    <p>
-      A meeting place.
-    </p>
-
-    <p>
-      A workspace.
-    </p>
-
-    <p>
-      Sometimes even a tiny sense of belonging.
-    </p>
-
-    <p>
-      And if I ever do decide to open one, I know one thing now:
-    </p>
-
-    <p>
-      <strong>I will spend just as much time studying the spreadsheet as I do choosing the coffee.</strong>
+      And perhaps someday, if I do decide to open a café of my own, I will spend just as much time studying spreadsheets as I do choosing coffee beans.
     </p>`
   ]
 }
