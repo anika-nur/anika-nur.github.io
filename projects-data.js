@@ -20,6 +20,28 @@
 
 const projectsData = [
   {
+    id: "CareThread",
+    type: "CS",
+    title: "CareThread",
+    excerpt: "One patient, many providers. This prototype gathers scattered records into a one-page brief for rural health center clinicians, and every claim in it links back to the record it came from.",
+    tags: ["Python", "SQLite", "Flask", "FHIR", "LLM"],
+    github: "https://github.com/anika-nur/CareThread.git",
+    live: null,
+    files: [],
+    readme: []
+  },
+  {
+    id: "ECG",
+    type: "CS",
+    title: "ECG Signal Lab",
+    excerpt: "Explore 12-lead ECG recordings through interactive waveforms and model predictions. A 1D CNN trained on 21,388 ECGs identifies five diagnostic categories.",
+    tags: ["Python", "PyTorch", "Streamlit", "Time series data"],
+    github: "https://github.com/anika-nur/ecg-signal-lab",
+    live: "https://anika-ecg-signal-lab.streamlit.app/",
+    files: [],
+    readme: []
+  },
+  {
     id: "parkinsons",
     type: "Bioinformatics",
     title: "Parkinson's Detection with Machine Learning",
@@ -53,20 +75,42 @@ const projectsData = [
     ]
   },
   {
-  id: "CAFE5",
-  type: "Bioinformatics",
-  title: "CAFE5 Analysis -- Gene Family Evolution in Bumble Bees",
-  excerpt: "A comparative-genomics pipeline that studies how gene families expand and contract across 11 Bombus (bumble bee) species...",
-  tags: ["CAFE5 Software", "Python", "R", "Orthofinder Software", "Genomics"],
-  github: "https://github.com/anika-nur/Cafe5_Analysis.git",
+    id: "CAFE5",
+    type: "Bioinformatics",
+    title: "CAFE5 Analysis -- Gene Family Evolution in Bumble Bees",
+    excerpt: "A comparative-genomics pipeline that studies how gene families expand and contract across 11 Bombus (bumble bee) species...",
+    tags: ["CAFE5 Software", "Python", "R", "Orthofinder Software", "Genomics"],
+    github: "https://github.com/anika-nur/Cafe5_Analysis.git",
+    live: null,
+    files: [],
+    readme: [
+      `A comparative-genomics pipeline that studies how gene families expand and contract across 11 Bombus (bumble bee) species, using CAFE5 to estimate the rate of gene gain and loss and to identify rapidly evolving gene families across the phylogeny.`,
+      `Starting from NCBI RefSeq protein data, the pipeline filters each gene to its longest isoform, clusters proteins into orthogroups with OrthoFinder, builds and refines an ultrametric species tree (Python + R/phytools), and formats everything into CAFE5-ready inputs -- with Apis mellifera (honeybee) as the outgroup. The core question: which gene families are changing significantly across bumble bees, and how fast?`,
+      `Fully scripted for an HPC cluster (SLURM), it's a reproducible, well-documented workflow spanning data retrieval, orthology inference, and phylogenetic modeling. Conducted at Colby College under Dr. David R. Angelini.`,
+      `Built with: CAFE5 · OrthoFinder · BioPython · R (phytools) · NCBI Datasets · Bash · SLURM`
+    ]
+  },
+  {
+  id: "Microbiome",
+  type: "CS",
+  title: "Microbiome Analysis with Python",
+  excerpt: "An end-to-end Python pipeline that analyzes the gut microbiomes of soapberry bugs (Jadera haematoloma) from 16S rRNA sequencing data.",
+  tags: ["Pandas", "Python", "Matplotlib", "Seaborn", "Jupyter Notebook"],
+  github: "https://github.com/anika-nur/Microbiome_Analysis_with_Python.git",
   live: null,
   files: [],
-  readme: [
-    `A comparative-genomics pipeline that studies how gene families expand and contract across 11 Bombus (bumble bee) species, using CAFE5 to estimate the rate of gene gain and loss and to identify rapidly evolving gene families across the phylogeny.`,
-    `Starting from NCBI RefSeq protein data, the pipeline filters each gene to its longest isoform, clusters proteins into orthogroups with OrthoFinder, builds and refines an ultrametric species tree (Python + R/phytools), and formats everything into CAFE5-ready inputs -- with Apis mellifera (honeybee) as the outgroup. The core question: which gene families are changing significantly across bumble bees, and how fast?`,
-    `Fully scripted for an HPC cluster (SLURM), it's a reproducible, well-documented workflow spanning data retrieval, orthology inference, and phylogenetic modeling. Conducted at Colby College under Dr. David R. Angelini.`,
-    `Built with: CAFE5 · OrthoFinder · BioPython · R (phytools) · NCBI Datasets · Bash · SLURM`
-  ]
+  readme: []
+  },
+{
+  id: "kintsugi",
+  type: "CS",
+  title: "Kintsugi",
+  excerpt: "You write about a hard period. The difficulties become cracks in a bowl, and whatever helped you through becomes the gold.",
+  tags: ["HTML", "CSS", "JavaScript"],
+  github: "https://github.com/anika-nur/Kintsugi.git",
+  live: "https://kintsugi-colby.github.io/",
+  files: [],
+  readme: []
 },
 {
 id: "Faceguard",
@@ -82,40 +126,8 @@ readme: [
   `The model pairs deep learning for feature learning with OpenCV for live image capture and processing, so verification runs in real time against a webcam feed. A trained model and full write-up accompany the code.`,
   `Built with: Python · TensorFlow/Keras · Siamese Neural Networks · OpenCV · Jupyter`
 ]
-},
-{
-id: "Microbiome",
-type: "CS",
-title: "Microbiome Analysis with Python",
-excerpt: "An end-to-end Python pipeline that analyzes the gut microbiomes of soapberry bugs (Jadera haematoloma) from 16S rRNA sequencing data.",
-tags: ["Pandas", "Python", "Matplotlib", "Seaborn", "Jupyter Notebook"],
-github: "https://github.com/anika-nur/Microbiome_Analysis_with_Python.git",
-live: null,
-files: [],
-readme: []
-},
-{
-id: "kintsugi",
-type: "CS",
-title: "Kintsugi",
-excerpt: "You write about a hard period. The difficulties become cracks in a bowl, and whatever helped you through becomes the gold.",
-tags: ["HTML", "CSS", "JavaScript"],
-github: "https://github.com/anika-nur/Kintsugi.git",
-live: "https://kintsugi-colby.github.io/",
-files: [],
-readme: []
-},
-{
-id: "ECG",
-type: "CS",
-title: "ECG Signal Lab",
-excerpt: "Explore 12-lead ECG recordings through interactive waveforms and model predictions. A 1D CNN trained on 21,388 ECGs identifies five diagnostic categories.",
-tags: ["Python", "PyTorch", "Streamlit", "Time series data"],
-github: "https://github.com/anika-nur/ecg-signal-lab",
-live: "https://anika-ecg-signal-lab.streamlit.app/",
-files: [],
-readme: []
 }
+
 
   // Add new projects below -- copy a block above and edit the fields.
   // {
