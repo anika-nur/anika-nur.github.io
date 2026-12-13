@@ -950,24 +950,40 @@ nav {
   --notch: 34px;                       /* radius of the corner scoops */
   --gap: 8px;                          /* distance of the inner outline */
   --ring: calc(var(--notch) + var(--gap));
-  --paper: #e9dfca;                    /* opaque so the corner tiles don't seam */
-  --line: rgba(160,136,72,0.55);
+  --glass: rgba(34,44,70,0.38);        /* translucent dusk-navy, unlike the parchment cards */
+  --line: rgba(201,169,110,0.7);
   position: relative;
+  isolation: isolate;                  /* keeps the ::after fill behind the text */
   max-width: 640px;
   margin: 1.75rem auto 0.5rem;
   padding: 2.6rem 3.1rem;
-  /* four corner tiles, each with a transparent bite out of its corner */
-  background:
-    radial-gradient(circle at 0 0,       transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) top left     / 51% 51% no-repeat,
-    radial-gradient(circle at 100% 0,    transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) top right    / 51% 51% no-repeat,
-    radial-gradient(circle at 0 100%,    transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) bottom left  / 51% 51% no-repeat,
-    radial-gradient(circle at 100% 100%, transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) bottom right / 51% 51% no-repeat;
-  filter: drop-shadow(0 10px 22px rgba(42,32,56,0.22));  /* follows the shape */
-  color: var(--ink2);
+  color: var(--cream);
   font-family: 'EB Garamond', Georgia, serif;
   font-size: 1.3rem;
   line-height: 1.75;
   text-align: center;
+}
+
+/* the translucent fill, with a bite masked out of each corner
+   (on a pseudo-element so the corner stars aren't masked away) */
+.lab-note::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  -webkit-mask:
+    radial-gradient(circle at 0 0,       transparent var(--notch), #000 calc(var(--notch) + 0.5px)) top left     / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 0,    transparent var(--notch), #000 calc(var(--notch) + 0.5px)) top right    / 51% 51% no-repeat,
+    radial-gradient(circle at 0 100%,    transparent var(--notch), #000 calc(var(--notch) + 0.5px)) bottom left  / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 100%, transparent var(--notch), #000 calc(var(--notch) + 0.5px)) bottom right / 51% 51% no-repeat;
+          mask:
+    radial-gradient(circle at 0 0,       transparent var(--notch), #000 calc(var(--notch) + 0.5px)) top left     / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 0,    transparent var(--notch), #000 calc(var(--notch) + 0.5px)) top right    / 51% 51% no-repeat,
+    radial-gradient(circle at 0 100%,    transparent var(--notch), #000 calc(var(--notch) + 0.5px)) bottom left  / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 100%, transparent var(--notch), #000 calc(var(--notch) + 0.5px)) bottom right / 51% 51% no-repeat;
 }
 
 /* inner gold outline that follows the scooped corners */
@@ -1005,7 +1021,7 @@ nav {
   font-family: 'Cinzel Decorative', serif;
   font-size: 1.2rem;
   letter-spacing: 0.03em;
-  color: var(--gold2);
+  color: var(--gold);
   margin-bottom: 0.85rem;
 }
 
