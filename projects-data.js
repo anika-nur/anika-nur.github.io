@@ -104,6 +104,17 @@ github: "https://github.com/anika-nur/Kintsugi.git",
 live: "https://kintsugi-colby.github.io/",
 files: [],
 readme: []
+},
+{
+id: "ECG",
+type: "CS",
+title: "ECG Signal Lab",
+excerpt: "Explore 12-lead ECG recordings through interactive waveforms and model predictions. A 1D CNN trained on 21,388 ECGs identifies five diagnostic categories.",
+tags: ["Python", "PyTorch", "Streamlit", "Time series data"],
+github: "https://github.com/anika-nur/ecg-signal-lab",
+live: "https://anika-ecg-signal-lab.streamlit.app/",
+files: [],
+readme: []
 }
 
   // Add new projects below -- copy a block above and edit the fields.
