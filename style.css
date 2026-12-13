@@ -944,6 +944,58 @@ nav {
   box-shadow: 0 4px 12px rgba(90,74,112,0.35);
 }
 
+/* intro note on the Projects page */
+.lab-note {
+  position: relative;
+  max-width: 640px;
+  margin: 1.75rem auto 0.5rem;
+  padding: 2rem 2.25rem;
+  background: rgba(237,227,207,0.9);
+  border: 1px solid rgba(201,169,110,0.35);
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(42,32,56,0.18);
+  color: var(--ink2);
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.3rem;
+  line-height: 1.75;
+  text-align: center;
+}
+
+.lab-note::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(160,136,72,0.35);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.lab-note p {
+  margin: 0;
+}
+
+.lab-note .lab-note-lead {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  color: var(--gold2);
+  margin-bottom: 0.85rem;
+}
+
+.lab-note-star {
+  position: absolute;
+  color: var(--gold);
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.lab-note-star.tl { top: 0.95rem; left: 1rem; }
+.lab-note-star.br { bottom: 0.95rem; right: 1rem; }
+
+@media (max-width: 560px) {
+  .lab-note { padding: 1.75rem 1.4rem; font-size: 1.2rem; }
+}
+
 .github-profile-link {
   display: inline-flex;
   align-items: center;
