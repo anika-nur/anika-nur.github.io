@@ -944,16 +944,25 @@ nav {
   box-shadow: 0 4px 12px rgba(90,74,112,0.35);
 }
 
-/* intro note on the Projects page */
+/* intro note on the Projects page:
+   a vintage lab-label shape with scooped (concave) corners */
 .lab-note {
+  --notch: 34px;                       /* radius of the corner scoops */
+  --gap: 8px;                          /* distance of the inner outline */
+  --ring: calc(var(--notch) + var(--gap));
+  --paper: #e9dfca;                    /* opaque so the corner tiles don't seam */
+  --line: rgba(160,136,72,0.55);
   position: relative;
   max-width: 640px;
   margin: 1.75rem auto 0.5rem;
-  padding: 2rem 2.25rem;
-  background: rgba(237,227,207,0.9);
-  border: 1px solid rgba(201,169,110,0.35);
-  border-radius: 4px;
-  box-shadow: 0 10px 30px rgba(42,32,56,0.18);
+  padding: 2.6rem 3.1rem;
+  /* four corner tiles, each with a transparent bite out of its corner */
+  background:
+    radial-gradient(circle at 0 0,       transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) top left     / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 0,    transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) top right    / 51% 51% no-repeat,
+    radial-gradient(circle at 0 100%,    transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) bottom left  / 51% 51% no-repeat,
+    radial-gradient(circle at 100% 100%, transparent var(--notch), var(--paper) calc(var(--notch) + 0.5px)) bottom right / 51% 51% no-repeat;
+  filter: drop-shadow(0 10px 22px rgba(42,32,56,0.22));  /* follows the shape */
   color: var(--ink2);
   font-family: 'EB Garamond', Georgia, serif;
   font-size: 1.3rem;
@@ -961,13 +970,31 @@ nav {
   text-align: center;
 }
 
+/* inner gold outline that follows the scooped corners */
 .lab-note::before {
   content: '';
   position: absolute;
-  inset: 7px;
-  border: 1px solid rgba(160,136,72,0.35);
-  border-radius: 2px;
+  inset: var(--gap);
   pointer-events: none;
+  background:
+    /* corner arcs, centred on the outer corners */
+    radial-gradient(circle at calc(-1 * var(--gap)) calc(-1 * var(--gap)),
+      transparent calc(var(--ring) - 0.5px), var(--line) var(--ring), var(--line) calc(var(--ring) + 0.6px), transparent calc(var(--ring) + 1.2px))
+      top left / var(--notch) var(--notch) no-repeat,
+    radial-gradient(circle at calc(100% + var(--gap)) calc(-1 * var(--gap)),
+      transparent calc(var(--ring) - 0.5px), var(--line) var(--ring), var(--line) calc(var(--ring) + 0.6px), transparent calc(var(--ring) + 1.2px))
+      top right / var(--notch) var(--notch) no-repeat,
+    radial-gradient(circle at calc(-1 * var(--gap)) calc(100% + var(--gap)),
+      transparent calc(var(--ring) - 0.5px), var(--line) var(--ring), var(--line) calc(var(--ring) + 0.6px), transparent calc(var(--ring) + 1.2px))
+      bottom left / var(--notch) var(--notch) no-repeat,
+    radial-gradient(circle at calc(100% + var(--gap)) calc(100% + var(--gap)),
+      transparent calc(var(--ring) - 0.5px), var(--line) var(--ring), var(--line) calc(var(--ring) + 0.6px), transparent calc(var(--ring) + 1.2px))
+      bottom right / var(--notch) var(--notch) no-repeat,
+    /* straight edges between the arcs */
+    linear-gradient(var(--line), var(--line)) top center    / calc(100% - 2 * var(--notch) + 4px) 1px no-repeat,
+    linear-gradient(var(--line), var(--line)) bottom center / calc(100% - 2 * var(--notch) + 4px) 1px no-repeat,
+    linear-gradient(var(--line), var(--line)) left center   / 1px calc(100% - 2 * var(--notch) + 4px) no-repeat,
+    linear-gradient(var(--line), var(--line)) right center  / 1px calc(100% - 2 * var(--notch) + 4px) no-repeat;
 }
 
 .lab-note p {
@@ -982,18 +1009,24 @@ nav {
   margin-bottom: 0.85rem;
 }
 
+/* a small gold star tucked into each corner scoop */
 .lab-note-star {
   position: absolute;
+  width: 18px;
+  height: 18px;
+  line-height: 18px;
+  text-align: center;
   color: var(--gold);
-  font-size: 0.9rem;
-  line-height: 1;
+  font-size: 0.95rem;
 }
 
-.lab-note-star.tl { top: 0.95rem; left: 1rem; }
-.lab-note-star.br { bottom: 0.95rem; right: 1rem; }
+.lab-note-star.tl { top: 0; left: 0; }
+.lab-note-star.tr { top: 0; right: 0; }
+.lab-note-star.bl { bottom: 0; left: 0; }
+.lab-note-star.br { bottom: 0; right: 0; }
 
 @media (max-width: 560px) {
-  .lab-note { padding: 1.75rem 1.4rem; font-size: 1.2rem; }
+  .lab-note { --notch: 26px; padding: 2.2rem 1.8rem; font-size: 1.2rem; }
 }
 
 .github-profile-link {
